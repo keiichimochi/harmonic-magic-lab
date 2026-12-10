@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>和声マジック研究所 / Harmonic Magic Lab — コード進行アナライザー</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">△7</div>
+      <div>
+        <h1 class="brand-title">和声マジック研究所 <span class="brand-sub">/ Harmonic Magic Lab</span></h1>
+        <p class="brand-desc">コードの持つ意味DB × 楽曲コード進行アナライザー</p>
+      </div>
+    </div>
+    <nav class="main-nav" aria-label="メインナビゲーション">
+      <button type="button" class="nav-btn is-active" data-tab="analyzer">楽曲アナライザー</button>
+      <button type="button" class="nav-btn" data-tab="database">コード意味DB <span id="db-count-badge" class="badge">58</span></button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- ==================== ANALYZER TAB ==================== -->
+    <section id="tab-analyzer" class="tab-panel is-active">
+      <!-- STEP 1: INGEST -->
+      <section class="panel step-panel">
+        <div class="step-header">
+          <span class="step-num">STEP 1</span>
+          <h2>YouTube URL または MP3 / 音声ファイルを読み込む</h2>
+        </div>
+
+        <div class="ingest-grid">
+          <div class="ingest-card">
+            <label for="youtube-url" class="field-label">YouTube URL</label>
+            <div class="input-row">
+              <input id="youtube-url" type="url" placeholder="https://www.youtube.com/watch?v=..." autocomplete="off">
+              <button type="button" id="btn-load-youtube" class="btn btn-primary">読み込む</button>
+            </div>
+            <div class="quick-tracks" id="recent-tracks">
+              <span class="muted">読み込み済み:</span>
+            </div>
+          </div>
+
+          <div class="ingest-card upload-card" id="dropzone">
+            <label for="file-upload" class="field-label">MP3 / WAV / M4A アップロード</label>
+            <div class="upload-inner">
+              <input id="file-upload" type="file" accept="audio/*,.mp3,.wav,.m4a,.flac,.ogg">
+              <p class="upload-hint">クリックまたはドラッグ＆ドロップで音声ファイルを読み込み</p>
+            </div>
+          </div>
+        </div>
+        <div id="ingest-status" class="status-banner" hidden></div>
+      </section>
+
+      <!-- STEP 2: SECTION SELECTOR & PLAYER -->
+      <section class="panel step-panel" id="section-panel" hidden>
+        <div class="step-header">
+          <span class="step-num">STEP 2</span>
+          <h2>分析する区間を指定</h2>
+          <div class="track-meta-inline" id="track-meta-inline"></div>
+        </div>
+
+        <div class="waveform-wrap">
+          <canvas id="waveform-canvas" width="1100" height="150" aria-label="音声波形と区間選択"></canvas>
+          <div class="waveform-hint">波形上をドラッグして分析区間を選択、または左右のハンドルを動かして微調整できます</div>
+        </div>
+
+        <div class="player-controls">
+          <div class="transport-group">
+            <button type="button" id="btn-play-pause" class="btn btn-secondary">▶ 再生</button>
+            <button type="button" id="btn-play-section" class="btn btn-secondary">⟳ 選択区間を再生</button>
+            <label class="checkbox-label">
+              <input type="checkbox" id="chk-loop-section" checked>
+              区間ループ
+            </label>
+            <span class="time-readout" id="playhead-readout">0:00.0 / 0:00.0</span>
+          </div>
+
+          <div class="range-group">
+            <label class="inline-field">
+              <span>開始 (秒)</span>
+              <input type="number" id="input-start" min="0" step="0.5" value="0">
+            </label>
+            <label class="inline-field">
+              <span>終了 (秒)</span>
+              <input type="number" id="input-end" min="1.5" step="0.5" value="30">
+            </label>
+            <button type="button" id="btn-select-full" class="btn btn-ghost">全体を選択</button>
+          </div>
+        </div>
+
+        <div class="analyze-bar">
+          <div class="options-group">
+            <label class="inline-field">
+              <span>キー設定</span>
+              <select id="select-key-override">
+                <option value="auto">自動判定 (推奨)</option>
+                <option value="0:major">C Major</option>
+                <option value="0:minor">C Minor</option>
+                <option value="2:major">D Major</option>
+                <option value="2:minor">D Minor</option>
+                <option value="4:major">E Major</option>
+                <option value="4:minor">E Minor</option>
+                <option value="5:major">F Major</option>
+                <option value="5:minor">F Minor</option>
+                <option value="7:major">G Major</option>
+                <option value="7:minor">G Minor</option>
+                <option value="9:major">A Major</option>
+                <option value="9:minor">A Minor</option>
+                <option value="11:major">B Major</option>
+                <option value="11:minor">B Minor</option>
+              </select>
+            </label>
+            <label class="inline-field">
+              <span>コード変化の細かさ</span>
+              <select id="select-sensitivity">
+                <option value="smooth">なめらか (骨格重視)</option>
+                <option value="normal" selected>標準 (推奨)</option>
+                <option value="high">細かい (経過和音重視)</option>
+              </select>
+            </label>
+          </div>
+
+          <button type="button" id="btn-run-analyze" class="btn btn-magic">✦ この区間を和声マジック解析する</button>
+        </div>
+
+        <audio id="audio-player" preload="auto"></audio>
+      </section>
+
+      <!-- STEP 3: ANALYSIS RESULT -->
+      <section id="result-area" hidden>
+        <!-- Live Harmonic Magic Lab Stage + Summary -->
+        <div class="result-top-grid">
+          <div class="panel live-stage" id="live-stage">
+            <div class="stage-track-label" id="stage-track-label">Track Title</div>
+            <div class="stage-chord-symbol" id="stage-chord-symbol">—</div>
+            <div class="stage-chord-roman" id="stage-chord-roman">—</div>
+            <div class="stage-category-pill" id="stage-category-pill">ダイアトニック</div>
+            <div class="stage-tagline" id="stage-tagline">再生すると、現在のコードと和声の意味がリアルタイムに表示されます</div>
+            <div class="stage-legend" id="stage-legend"></div>
+          </div>
+
+          <div class="panel summary-panel">
+            <div class="step-header">
+              <span class="step-num">STEP 3</span>
+              <h2>和声マジック解析レポート</h2>
+            </div>
+
+            <div class="metrics-row" id="metrics-row"></div>
+            <p class="summary-text" id="summary-text"></p>
+
+            <div class="emotion-chips" id="emotion-chips"></div>
+
+            <div class="sub-block" id="patterns-block" hidden>
+              <h3>検出された定番・和声マジック進行</h3>
+              <div class="patterns-list" id="patterns-list"></div>
+            </div>
+
+            <div class="sub-block" id="magic-moments-block" hidden>
+              <h3>ハイライト：和声マジックポイント</h3>
+              <div class="magic-moments-list" id="magic-moments-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chord Progression Timeline & Meaning Inspector -->
+        <div class="panel timeline-panel">
+          <div class="timeline-header">
+            <h2>コード進行タイムライン <span class="muted">（カードをクリックすると該当箇所へジャンプ＆詳細表示）</span></h2>
+          </div>
+          <div class="chord-timeline" id="chord-timeline"></div>
+        </div>
+
+        <div class="panel inspector-panel" id="chord-inspector" hidden>
+          <div class="inspector-head">
+            <div>
+              <span class="inspector-symbol" id="ins-symbol"></span>
+              <span class="inspector-roman" id="ins-roman"></span>
+              <span class="inspector-role" id="ins-role"></span>
+            </div>
+            <span class="inspector-time" id="ins-time"></span>
+          </div>
+          <p class="inspector-tagline" id="ins-tagline"></p>
+          <p class="inspector-detail" id="ins-detail"></p>
+          <div class="inspector-meta-grid">
+            <div class="meta-box">
+              <h4>ボイスリーディング / 響きのコツ</h4>
+              <p id="ins-tip"></p>
+            </div>
+            <div class="meta-box">
+              <h4>感情キーワード・ベース進行・参考楽曲</h4>
+              <div id="ins-tags" class="emotion-chips"></div>
+              <p id="ins-bass" class="muted"></p>
+              <p id="ins-examples" class="muted"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== DATABASE TAB ==================== -->
+    <section id="tab-database" class="tab-panel" hidden>
+      <section class="panel">
+        <div class="db-toolbar">
+          <div>
+            <h2>コード意味データベース</h2>
+            <p class="muted">和声マジック研究所 (@sound_blueprints) のコード分析視点に基づく、度数ごとの役割・感情・響きの理由</p>
+          </div>
+          <button type="button" id="btn-open-add-chord" class="btn btn-primary">＋ コード意味を追加 / 編集</button>
+        </div>
+
+        <div class="db-filters">
+          <input type="search" id="db-search" placeholder="コード度数・感情タグ・解説で検索 (例: IVm, 切なさ, 浮遊感, #IVm7)">
+          <select id="db-filter-mode">
+            <option value="">すべてのモード (Major / Minor)</option>
+            <option value="major">Major Key</option>
+            <option value="minor">Minor Key</option>
+          </select>
+          <select id="db-filter-category">
+            <option value="">すべてのカテゴリ</option>
+            <option value="diatonic">ダイアトニック</option>
+            <option value="secondary_dominant">セカンダリードミナント / 代理</option>
+            <option value="modal_interchange">モーダルインターチェンジ</option>
+            <option value="chromatic_magic">クロマチック / 特殊和音</option>
+            <option value="slash_voicing">分数コード / ペダル / 浮遊</option>
+          </select>
+        </div>
+
+        <div class="db-grid" id="db-grid"></div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Native Modal Dialog for Adding/Editing Chord Meaning -->
+  <dialog id="chord-dialog" closedby="any" aria-labelledby="chord-dialog-title">
+    <h1 id="chord-dialog-title" class="dialog-title">コード意味をDBに登録 / 更新</h1>
+    <form id="chord-form" method="dialog" class="dialog-form">
+      <div class="form-row-2">
+        <label>
+          <span>度数表記 (例: #IVm7(b5), bVII△7)</span>
+          <input type="text" name="roman" required autofocus placeholder="bVII△7">
+        </label>
+        <label>
+          <span>キーモード</span>
+          <select name="key_mode">
+            <option value="major">Major Key</option>
+            <option value="minor">Minor Key</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="form-row-2">
+        <label>
+          <span>カテゴリ (色分け)</span>
+          <select name="category">
+            <option value="diatonic">ダイアトニック (白)</option>
+            <option value="secondary_dominant">セカンダリードミナント (金)</option>
+            <option value="modal_interchange">モーダルインターチェンジ (紫)</option>
+            <option value="chromatic_magic">クロマチック / 特殊和音 (桃)</option>
+            <option value="slash_voicing">分数 / ペダル / 浮遊 (水色)</option>
+          </select>
+        </label>
+        <label>
+          <span>和声機能</span>
+          <input type="text" name="function_role" required placeholder="モーダルインターチェンジ (同主短調借用)">
+        </label>
+      </div>
+
+      <label>
+        <span>和声マジック研究所風ひとことテロップ</span>
+        <input type="text" name="short_tagline" required placeholder="意外な着地！浮遊感">
+      </label>
+
+      <label>
+        <span>感情タグ (カンマ区切り)</span>
+        <input type="text" name="emotional_tags" placeholder="浮遊感, 切なさ, ノスタルジー">
+      </label>
+
+      <label>
+        <span>詳しい意味・なぜグッとくるのか</span>
+        <textarea name="meaning_detail" rows="3" required placeholder="このコードが曲の中でどのような色彩や感情を生むか..."></textarea>
+      </label>
+
+      <label>
+        <span>ボイスリーディング / アレンジのコツ</span>
+        <input type="text" name="voice_leading_tip" placeholder="内声の半音下降やベースラインの連結など">
+      </label>
+
+      <div class="dialog-actions">
+        <button type="button" id="btn-cancel-dialog" class="btn btn-ghost">キャンセル</button>
+        <button type="submit" value="save" class="btn btn-primary">DBに保存</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

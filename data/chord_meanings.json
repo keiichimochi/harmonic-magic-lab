@@ -1,0 +1,1345 @@
+{
+  "meta": {
+    "source": "和声マジック研究所 / Harmonic Magic Lab (@sound_blueprints) 調査ベース",
+    "version": "1.0.0",
+    "categories": {
+      "diatonic": {
+        "label": "ダイアトニック",
+        "color": "#F8FAFC",
+        "description": "キーの骨格を作る基本コード群。安定・展開・緊張の基準点。"
+      },
+      "secondary_dominant": {
+        "label": "セカンダリードミナント / 代理",
+        "color": "#F5D061",
+        "description": "一時的な引力やドラマチックな推進力、寂寥感・高揚感を生む借用ドミナント。"
+      },
+      "modal_interchange": {
+        "label": "モーダルインターチェンジ",
+        "color": "#C4B5FD",
+        "description": "同主調や他モードからの借用。一瞬で景色や湿度を変える「和声マジック」の要。"
+      },
+      "chromatic_magic": {
+        "label": "クロマチック / 特殊和音",
+        "color": "#FDA4AF",
+        "description": "半音階的ベースラインや内声のうねりを生むディミニッシュ・オーギュメント・#IVm7(b5)等。"
+      },
+      "slash_voicing": {
+        "label": "分数コード / ペダル / 浮遊ボイシング",
+        "color": "#7DD3FC",
+        "description": "ベースラインの滑らかさやペダルポイント、sus4による洗練された浮遊感の演出。"
+      }
+    }
+  },
+  "chords": [
+    {
+      "roman": "I",
+      "key_mode": "major",
+      "category": "diatonic",
+      "function_role": "トニック (T)",
+      "short_tagline": "着地。揺るぎない安定感",
+      "emotional_tags": [
+        "安定",
+        "解放",
+        "ホーム",
+        "素朴"
+      ],
+      "meaning_detail": "楽曲の重力中心となるトニック。すべての緊張がほどけ、物語の出発点または帰着点として機能する。",
+      "voice_leading_tip": "前のV7の導音(7th度)が半音上がってルートへ、3rd/7thが滑らかに解決すると最も心地よい着地になる。",
+      "example_tracks": [
+        "光田康典『風の憧憬』",
+        "ゲーム音楽・王道ポップス全般"
+      ]
+    },
+    {
+      "roman": "I△7",
+      "key_mode": "major",
+      "category": "diatonic",
+      "function_role": "トニック (T)",
+      "short_tagline": "着地。洗練された透明感と安定",
+      "emotional_tags": [
+        "透明感",
+        "都会的",
+        "穏やか",
+        "ノスタルジー"
+      ],
+      "meaning_detail": "トニックに長7度(M7)を加えることで、素朴な安定感に少しの切なさと都会的な光沢が宿る。着地しつつも余韻を残す響き。",
+      "voice_leading_tip": "ルートとM7の半音ぶつかり（長7度）が内声で優しく響くボイシングにすると極上の浮遊感が出る。",
+      "example_tracks": [
+        "光田康典『風の憧憬』",
+        "キリンジ『休日ダイヤ』",
+        "シティポップ全般"
+      ]
+    },
+    {
+      "roman": "IIm",
+      "key_mode": "major",
+      "category": "diatonic",
+      "function_role": "サブドミナント代理 (SD)",
+      "short_tagline": "しっとりとした助走、物語のつなぎ",
+      "emotional_tags": [
+        "控えめ",
+        "陰影",
+        "助走",
+        "優しさ"
+      ],
+      "meaning_detail": "IVと同じサブドミナント機能を持ちながら、マイナーの響きで少し落ち着いた陰影を与える。Vへ向かう最も自然な橋渡し。",
+      "voice_leading_tip": "ベースが完全4度上行（II→V→I）する強進行の起点として絶大な推進力を発揮する。",
+      "example_tracks": [
+        "J-POP・ジャズスタンダード全般"
+      ]
+    },
+    {
+      "roman": "IIm7",
+      "key_mode": "major",
+      "category": "diatonic",
+      "function_role": "サブドミナント代理 (SD)",
+      "short_tagline": "都会的な潤いを持つ滑らかな助走",
+      "emotional_tags": [
+        "洗練",
+        "ジャジー",
+        "柔らかさ",
+        "推進力"
+      ],
+      "meaning_detail": "IImにm7（キーのトニック音！）が乗ることで、温かみと洗練を両立した響きになる。ツーファイブ(IIm7→V7)の要。",
+      "voice_leading_tip": "IIm7の7thが半音下がってV7の3rdへ繋がるガイドトーンの動きが美しい。",
+      "example_tracks": [
+        "Steely Dan『Deacon Blues』",
+        "NewJeans『Attention』"
+      ]
+    },
+    {
+      "roman": "IIIm",
+      "key_mode": "major",
+      "category": "diatonic",
+      "function_role": "トニック代理 (T/D)",
+      "short_tagline": "淡い切なさ、トニックの影",
+      "emotional_tags": [
+        "切ない",
+        "儚い",
+        "淡い",
+        "黄昏"
+      ],
+      "meaning_detail": "Iと2音を共有するトニック代理だが、導音を含むため完全には落ち着かない。Iより一歩引いた淡い切なさと叙情性を演出する。",
+      "voice_leading_tip": "IV△7→V7→IIIm7→VIm7の王道進行で、高揚感を一度切なく受け止める名脇役。",
+      "example_tracks": [
+        "MISIA『Everything』",
+        "J-POPバラード全般"
+      ]
+    },
+    {
+      "roman": "IIIm7",
+      "key_mode": "major",
+      "category": "diatonic",
+      "function_role": "トニック代理 (T)",
+      "short_tagline": "切なさと都会感が交差する通過点",
+      "emotional_tags": [
+        "切なさ",
+        "都会的",
+        "余韻",
+        "軽やか"
+      ],
+      "meaning_detail": "I△7の上部構造を含むため、トニックの代わりに置くと「着地しきらない切なさ」が生まれる。VIm7へ5度下降する推進力も持つ。",
+      "voice_leading_tip": "IV△7から半音/全音で滑らかに移行する内声が美しい。",
+      "example_tracks": [
+        "鹿乃『CAFUNE』",
+        "松木美定『魔術師たちの夜』"
+      ]
+    },
+    {
+      "roman": "IV",
+      "key_mode": "major",
+      "category": "diatonic",
+      "function_role": "サブドミナント (SD)",
+      "short_tagline": "視界が開ける！物語の広がり",
+      "emotional_tags": [
+        "広がり",
+        "開放感",
+        "希望",
+        "冒険"
+      ],
+      "meaning_detail": "トニックから一歩外へ踏み出すサブドミナント。サビ頭や場面転換に置くと、一気に景色が開けるような開放感と高揚感をもたらす。",
+      "voice_leading_tip": "IからIVへ動くときの4度上行は、胸がふくらむような感情の高まりを作る。",
+      "example_tracks": [
+        "FFシリーズ フィールド曲",
+        "J-POPサビ頭全般"
+      ]
+    },
+    {
+      "roman": "IV△7",
+      "key_mode": "major",
+      "category": "diatonic",
+      "function_role": "サブドミナント (SD)",
+      "short_tagline": "エモさの原点！甘く切ない広がり",
+      "emotional_tags": [
+        "エモい",
+        "浮遊感",
+        "甘酸っぱい",
+        "ノスタルジー"
+      ],
+      "meaning_detail": "IVに長7度（キーの3rd）が加わることで、開放感の中に胸を締めつけるような甘酸っぱさが宿る。現代ポップスで最も愛される起点コード。",
+      "voice_leading_tip": "9thや#11th(リディアン)をわずかに滲ませると、映画音楽やゲーム音楽的な幻想感が増す。",
+      "example_tracks": [
+        "きゅるりんってしてみて『♡♡♡わんだーらんど』",
+        "アイカツ！『オリジナルスター☆彡』"
+      ]
+    },
+    {
+      "roman": "V",
+      "key_mode": "major",
+      "category": "diatonic",
+      "function_role": "ドミナント (D)",
+      "short_tagline": "トニックへ引き寄せる強い引力",
+      "emotional_tags": [
+        "緊張",
+        "高揚",
+        "推進力",
+        "期待"
+      ],
+      "meaning_detail": "導音を含み、Iへ解決したくてたまらない緊張感を作るドミナント。曲にドラマとエネルギーのピークを与える。",
+      "voice_leading_tip": "そのままIへ解決せずVImやbVIへ裏切る（偽終止）と一気にエモさが増す。",
+      "example_tracks": [
+        "クラシック・ゲーム音楽・ポップス全般"
+      ]
+    },
+    {
+      "roman": "V",
+      "key_mode": "minor",
+      "category": "secondary_dominant",
+      "function_role": "ハーモニックマイナー・ドミナント (D)",
+      "short_tagline": "導音が鳴り響く！劇的な解決への強い引力",
+      "emotional_tags": [
+        "情熱",
+        "劇的",
+        "緊張感",
+        "推進力"
+      ],
+      "meaning_detail": "自然短音階のVmをメジャー化（導音#7thを導入）することで、Imへ強く引き戻す劇的なドラマとクラシック的な緊張感を生む。",
+      "voice_leading_tip": "IVm → V → Im や bVI → V → Im の流れは哀愁と情熱の王道カデンツ。",
+      "example_tracks": [
+        "FINAL FANTASY III『果てしなき大海原』",
+        "クラシック・ゲーム音楽全般"
+      ]
+    },
+    {
+      "roman": "bII",
+      "key_mode": "minor",
+      "category": "modal_interchange",
+      "function_role": "ナポリの和音 / フリジアン借用 (SDm)",
+      "short_tagline": "ナポリの魔法！一気に荘厳で神秘的な異空間へ",
+      "emotional_tags": [
+        "神秘的",
+        "荘厳",
+        "ドラマチック",
+        "異世界"
+      ],
+      "meaning_detail": "フリジアン由来の半音上メジャーコード（ナポリの和音）。短調のドラマの中で突然現れると、映画やRPGの壮大な転機のような深い感動と緊張感を生む。",
+      "voice_leading_tip": "bII → V → Im はクラシックから植松伸夫サウンドまで愛される劇的カデンツ。",
+      "example_tracks": [
+        "FINAL FANTASY III『果てしなき大海原』",
+        "ベートーヴェン『月光』"
+      ]
+    },
+    {
+      "roman": "V7",
+      "key_mode": "major",
+      "category": "diatonic",
+      "function_role": "ドミナント (D)",
+      "short_tagline": "トライトーンが生む強烈な解決欲求",
+      "emotional_tags": [
+        "緊張感",
+        "ドラマチック",
+        "推進力",
+        "解決への渇望"
+      ],
+      "meaning_detail": "3rdと7thの間にトライトーン（増4度/減5度）を内包し、Iへ吸い込まれるような最強の和声的重力を生み出す。",
+      "voice_leading_tip": "b9やb13などのオルタードテンションを加えるとジャジーで大人っぽい色気が出る。",
+      "example_tracks": [
+        "椎名林檎『正しい街』",
+        "Mariah Carey『All I Want For Christmas Is You』"
+      ]
+    },
+    {
+      "roman": "Vsus4",
+      "key_mode": "major",
+      "category": "slash_voicing",
+      "function_role": "ドミナント浮遊 (D)",
+      "short_tagline": "導音を焦らす、洗練された浮遊ドミナント",
+      "emotional_tags": [
+        "浮遊感",
+        "爽やか",
+        "期待感",
+        "洗練"
+      ],
+      "meaning_detail": "Vの3rd（導音）を4th（トニック音）で保留することで、泥臭いドミナント感を消し、都会的で爽やかな浮遊感を保ったまま次へ繋ぐ。",
+      "voice_leading_tip": "G13sus4やIV/V（F/G）として弾くと、シティポップやJ-Fusionの象徴的な響きになる。",
+      "example_tracks": [
+        "山本真央樹『Little Universe』",
+        "Fujii Kaze『You』"
+      ]
+    },
+    {
+      "roman": "VIm",
+      "key_mode": "major",
+      "category": "diatonic",
+      "function_role": "トニック代理 (T)",
+      "short_tagline": "陰りと哀愁をまとう、もう一つのホーム",
+      "emotional_tags": [
+        "哀愁",
+        "切なさ",
+        "内省",
+        "ドラマ"
+      ],
+      "meaning_detail": "平行短調のトニックにあたる代理和音。Vからここに進む「偽終止」は、期待を切なく裏切る定番の涙腺ポイント。",
+      "voice_leading_tip": "VIm→VIm△7→VIm7→VIm6と内声を半音下降させるクリシェも絶品。",
+      "example_tracks": [
+        "ポケモンBW『勝利は目の前！』",
+        "J-POP全般"
+      ]
+    },
+    {
+      "roman": "VIm7",
+      "key_mode": "major",
+      "category": "diatonic",
+      "function_role": "トニック代理 (T)",
+      "short_tagline": "切なさを包み込む、都会的な哀愁",
+      "emotional_tags": [
+        "哀愁",
+        "メロウ",
+        "優しさ",
+        "余韻"
+      ],
+      "meaning_detail": "VImにm7が加わることで、暗すぎずメロウで温かな切なさに変化する。Iの代理として着地すると物語に奥行きが出る。",
+      "voice_leading_tip": "丸サ進行や王道進行の着地点として、次のループへ自然に繋ぐハブになる。",
+      "example_tracks": [
+        "NewJeans『Attention』",
+        "キリンジ『癇癪と色気』"
+      ]
+    },
+    {
+      "roman": "VIIm7(b5)",
+      "key_mode": "major",
+      "category": "diatonic",
+      "function_role": "ドミナント代理 / マイナー2-5起点",
+      "short_tagline": "不安定でミステリアスな緊張のスパイス",
+      "emotional_tags": [
+        "ミステリアス",
+        "切迫感",
+        "都会的",
+        "不穏"
+      ],
+      "meaning_detail": "ルート抜きのV9とも言える響き。VImへ解決するマイナー・ツーファイブ（VIIm7(b5)→III7→VIm）の起点として劇的な切なさを演出する。",
+      "voice_leading_tip": "続くIII7(b9)へ滑らかに内声が半音下降すると、一気に大人っぽいドラマが生まれる。",
+      "example_tracks": [
+        "椎名林檎『正しい街』",
+        "ボサノヴァ・渋谷系楽曲全般"
+      ]
+    },
+    {
+      "roman": "I/III",
+      "key_mode": "major",
+      "category": "slash_voicing",
+      "function_role": "トニック第1転回形 (T)",
+      "short_tagline": "キャッチーなベースライン！軽やかな推進力",
+      "emotional_tags": [
+        "軽やか",
+        "滑らか",
+        "爽やか",
+        "推進力"
+      ],
+      "meaning_detail": "Iのベースを3rd(III)に置く転回形。どっしり止まらずにIVやIImへ半音・全音で滑らかに繋がるため、洗練された疾走感と優しさが生まれる。",
+      "voice_leading_tip": "IV→I/III→IIm7 のようにベースが順次下降するラインは名曲の鉄板。",
+      "example_tracks": [
+        "くるり『言葉はさんかく こころは四角』",
+        "清 竜人25『愛してる♡キスしたい♡Hしたい♡』"
+      ]
+    },
+    {
+      "roman": "I/IV",
+      "key_mode": "major",
+      "category": "slash_voicing",
+      "function_role": "サブドミナント浮遊 (SD)",
+      "short_tagline": "優しくて素朴、透明な浮遊感",
+      "emotional_tags": [
+        "優しい",
+        "透明感",
+        "浮遊感",
+        "素朴"
+      ],
+      "meaning_detail": "IVのベース上にIのトライアドを乗せた響き（実質IV△9）。トニックの安心感とサブドミナントの広がりが同時に鳴る、極上に優しいサウンド。",
+      "voice_leading_tip": "ベースをIVに保ったまま上声だけ動かすと、ノスタルジックな余韻が際立つ。",
+      "example_tracks": [
+        "くるり『言葉はさんかく こころは四角』"
+      ]
+    },
+    {
+      "roman": "IV/V",
+      "key_mode": "major",
+      "category": "slash_voicing",
+      "function_role": "ドミナントsus4 (D)",
+      "short_tagline": "9th/11thがきらめく、都会派ドミナント",
+      "emotional_tags": [
+        "都会的",
+        "洗練",
+        "爽やか",
+        "浮遊感"
+      ],
+      "meaning_detail": "Vのベース上にIVを乗せた分数コード（実質V9sus4 / V11）。通常のV7より角が取れ、AOR・シティポップ・アニメソングの洗練されたサビ前に不可欠。",
+      "voice_leading_tip": "IV/V → V7 → I のように解決を焦らすのも、そのままI△7へ着地するのも絶品。",
+      "example_tracks": [
+        "くるり『言葉はさんかく こころは四角』",
+        "MISIA『Everything』",
+        "Steely Dan"
+      ]
+    },
+    {
+      "roman": "V/VII",
+      "key_mode": "major",
+      "category": "slash_voicing",
+      "function_role": "ドミナント第1転回形 (D)",
+      "short_tagline": "ベースが滑らかに降りる、端正な橋渡し",
+      "emotional_tags": [
+        "端正",
+        "切ない",
+        "美しい流れ",
+        "クラシック"
+      ],
+      "meaning_detail": "Vのベースを導音(VII)にした転回形。I → V/VII → VIm のベース順次下降は、聴く人の心を自然につかむ黄金のライン。",
+      "voice_leading_tip": "ベースが I → VII → VI と階段を降りるように響かせることで叙情性が倍増する。",
+      "example_tracks": [
+        "カノン進行",
+        "FF・クロノトリガー系ゲーム音楽"
+      ]
+    },
+    {
+      "roman": "III7",
+      "key_mode": "major",
+      "category": "secondary_dominant",
+      "function_role": "セカンダリードミナント (V7/vi)",
+      "short_tagline": "胸をぎゅっと掴む！切なさと色気の起爆剤",
+      "emotional_tags": [
+        "切ない",
+        "エモい",
+        "色気",
+        "ドラマチック"
+      ],
+      "meaning_detail": "VImへ向かうセカンダリードミナント。ノンダイアトニック音（#5度）が鳴った瞬間、甘く切ない緊張感が走り、J-POPや丸サ進行の中毒性を生み出す。",
+      "voice_leading_tip": "VImへ素直に行くだけでなく、IVへ偽終止するとさらにドラマチック。",
+      "example_tracks": [
+        "椎名林檎『丸の内サディスティック』",
+        "鹿乃『CAFUNE』",
+        "少女時代『Snowy Wish』"
+      ]
+    },
+    {
+      "roman": "VI7",
+      "key_mode": "major",
+      "category": "secondary_dominant",
+      "function_role": "セカンダリードミナント (V7/ii)",
+      "short_tagline": "寂寥感とノスタルジー、一歩大人びた転回",
+      "emotional_tags": [
+        "寂寥感",
+        "ノスタルジー",
+        "大人っぽい",
+        "推進力"
+      ],
+      "meaning_detail": "本来マイナーのVImをメジャー/ドミナント化（V/ii）することで、一気に視界が引き締まり、切なくも温かい寂寥感とIImへの強い推進力が生まれる。",
+      "voice_leading_tip": "VI7(b9)やVIのトライアドで使うと、懐かしさと少しの切なさが際立つ。",
+      "example_tracks": [
+        "光田康典『風の憧憬』",
+        "Antônio Carlos Jobim『Águas de Março』"
+      ]
+    },
+    {
+      "roman": "VI",
+      "key_mode": "major",
+      "category": "secondary_dominant",
+      "function_role": "セカンダリードミナント (V/ii)",
+      "short_tagline": "寂寥感、、、胸に染みるメジャー化",
+      "emotional_tags": [
+        "寂寥感",
+        "切なさ",
+        "ノスタルジー",
+        "意外性"
+      ],
+      "meaning_detail": "VImの3rdを半音上げてメジャー化する和声マジック。哀愁の中に一瞬光が差し込むような、あるいは言葉にならない寂寥感を呼び起こす。",
+      "voice_leading_tip": "IImへ解決する流れの中で、#1度（長3度）の音が旋律や内声で際立つと鳥肌が立つ。",
+      "example_tracks": [
+        "光田康典『風の憧憬』"
+      ]
+    },
+    {
+      "roman": "II7",
+      "key_mode": "major",
+      "category": "secondary_dominant",
+      "function_role": "セカンダリードミナント / ドッペルドミナント (V7/V)",
+      "short_tagline": "視界がパッと明るくなる！期待感のブースト",
+      "emotional_tags": [
+        "高揚感",
+        "明るさ",
+        "希望",
+        "ワクワク"
+      ],
+      "meaning_detail": "Vへ向かうドッペルドミナント。#IVの音がリディアン的な輝きをもたらし、サビ前や展開部で一気に気分を押し上げる。",
+      "voice_leading_tip": "II7 → V7 と王道に繋ぐほか、II7 → IVm → I と切なく落とす技も渋谷系・ポップスで大人気。",
+      "example_tracks": [
+        "清 竜人『ぶどう♡Grape♡For♡You♡』",
+        "小倉優子『オンナのコ♡オトコのコ』"
+      ]
+    },
+    {
+      "roman": "I7",
+      "key_mode": "major",
+      "category": "secondary_dominant",
+      "function_role": "セカンダリードミナント (V7/IV)",
+      "short_tagline": "ブルージーな色気と、IVへ駆け出す推進力",
+      "emotional_tags": [
+        "ブルージー",
+        "高揚",
+        "推進力",
+        "グルーヴ"
+      ],
+      "meaning_detail": "トニックに短7度(b7)を加えてIVへのドミナントに変身させる技。安定していたはずのホームが突然動き出し、サビや新展開へグッと引き込む。",
+      "voice_leading_tip": "I△7 → I7 → IV△7 の内声半音下降（1 → 7 → b7 → 6）は極上の心地よさ。",
+      "example_tracks": [
+        "丸サ進行",
+        "Lawrence『Your Call Is Important To Us』"
+      ]
+    },
+    {
+      "roman": "IVm",
+      "key_mode": "major",
+      "category": "modal_interchange",
+      "function_role": "サブドミナントマイナー (SDM / 同主短調借用)",
+      "short_tagline": "一気に切なさが押し寄せる！和声マジックの王様",
+      "emotional_tags": [
+        "切なさ",
+        "郷愁",
+        "涙腺",
+        "ノスタルジー"
+      ],
+      "meaning_detail": "同主短調から借りてくるサブドミナントマイナーの代表格。IVの明るい広がりからIVmへ変わった瞬間、長6度がb6度へ半音下がり、胸を締めつけるような郷愁が溢れ出す。",
+      "voice_leading_tip": "IV → IVm → I の「6 → b6 → 5」という内声の半音下降が、魔法の正体。",
+      "example_tracks": [
+        "吉松隆『名前のロマンス』",
+        "Mariah Carey『All I Want For Christmas Is You』",
+        "ビートルズ・J-POP名曲多数"
+      ]
+    },
+    {
+      "roman": "IVm7",
+      "key_mode": "major",
+      "category": "modal_interchange",
+      "function_role": "サブドミナントマイナー (SDM)",
+      "short_tagline": "都会的な透明感と、じわっと滲む切なさ",
+      "emotional_tags": [
+        "切なさ",
+        "都会的",
+        "メロウ",
+        "透明感"
+      ],
+      "meaning_detail": "IVmにm7を加えた洗練バージョン。切なさを保ちつつも重すぎず、bVII7へ繋ぐバックドア進行（IVm7→bVII7→I△7）の起点として極上の余韻を作る。",
+      "voice_leading_tip": "IVm6にするとさらにクラシック・ボサノヴァ的な甘美な切なさが増す。",
+      "example_tracks": [
+        "吉松隆『名前のロマンス』",
+        "Fujii Kaze『You』"
+      ]
+    },
+    {
+      "roman": "IVm6",
+      "key_mode": "major",
+      "category": "modal_interchange",
+      "function_role": "サブドミナントマイナー (SDM)",
+      "short_tagline": "映画のワンシーンのような甘美なノスタルジー",
+      "emotional_tags": [
+        "甘美",
+        "ノスタルジー",
+        "映画的",
+        "余韻"
+      ],
+      "meaning_detail": "IVmに長6度(II音)が加わることでトライトーンが生まれ、Iへ吸い込まれるような独特の引力とノスタルジックな香りを放つ。",
+      "voice_leading_tip": "実質IIm7(b5)/IVと同じ構成音。終止の直前に挟むと忘れられない余韻が残る。",
+      "example_tracks": [
+        "ラフマニノフ『交響曲2番3楽章』",
+        "映画音楽・渋谷系"
+      ]
+    },
+    {
+      "roman": "bVII",
+      "key_mode": "major",
+      "category": "modal_interchange",
+      "function_role": "モーダルインターチェンジ (ミクソリディアン / 同主短調)",
+      "short_tagline": "壮大で開放的！予想を裏切る浮遊と解放",
+      "emotional_tags": [
+        "壮大",
+        "浮遊感",
+        "ロック",
+        "冒険心"
+      ],
+      "meaning_detail": "ミクソリディアンや同主短調から借りる全音下のメジャーコード。導音がないためクラシック的な解決とは違う、大空へ抜けるような解放感・ファンタジー感を生む。",
+      "voice_leading_tip": "bVI → bVII → I（マリオ進行）は英雄的・感動的なエンディングの代名詞。",
+      "example_tracks": [
+        "FFシリーズ",
+        "ゲーム音楽・ロックアンセム"
+      ]
+    },
+    {
+      "roman": "bVII△7",
+      "key_mode": "major",
+      "category": "modal_interchange",
+      "function_role": "モーダルインターチェンジ (同主短調借用)",
+      "short_tagline": "意外な着地！宙に浮かぶような浮遊感",
+      "emotional_tags": [
+        "浮遊感",
+        "意外性",
+        "幻想的",
+        "余韻"
+      ],
+      "meaning_detail": "トニックに着地すると思わせてbVII△7に降り立つことで、ふわりと重力が消えたような不思議な浮遊感と爽やかな余韻を生む。",
+      "voice_leading_tip": "長7度(キーの6th)が優しく響き、次のIへ全音上行してもそのまま溶けても美しい。",
+      "example_tracks": [
+        "くるり『言葉はさんかく こころは四角』",
+        "シティポップ・ネオソウル"
+      ]
+    },
+    {
+      "roman": "bVII7",
+      "key_mode": "major",
+      "category": "modal_interchange",
+      "function_role": "バックドアドミナント (同主短調借用)",
+      "short_tagline": "裏口からふわっと帰還！極上のジャジー解決",
+      "emotional_tags": [
+        "おしゃれ",
+        "ジャジー",
+        "洗練",
+        "意外性"
+      ],
+      "meaning_detail": "V7ではなく全音下のbVII7からI△7へ解決する「バックドア進行」の要。甘く都会的な浮遊感のままトニックへ滑り込む。",
+      "voice_leading_tip": "IVm7 → bVII7 → I△7 の流れは、聴いた瞬間に「おしゃれ！」と感じる魔法の方程式。",
+      "example_tracks": [
+        "Steely Dan『Deacon Blues』",
+        "星野源『Glitch』"
+      ]
+    },
+    {
+      "roman": "bVI",
+      "key_mode": "major",
+      "category": "modal_interchange",
+      "function_role": "モーダルインターチェンジ (同主短調借用)",
+      "short_tagline": "一気にドラマが動き出す！壮大で切ない転調感",
+      "emotional_tags": [
+        "壮大",
+        "ドラマチック",
+        "エピック",
+        "切ない"
+      ],
+      "meaning_detail": "同主短調のVI度。メジャーキーの中に突然現れると、映画のカメラが一気に引いて壮大な景色が広がるようなドラマチックな衝撃を与える。",
+      "voice_leading_tip": "V7 → bVI の偽終止や、bVI → bVII → I の英雄進行で最大の効果を発揮する。",
+      "example_tracks": [
+        "FFシリーズ",
+        "ポケモンBW『勝利は目の前！』"
+      ]
+    },
+    {
+      "roman": "bVI△7",
+      "key_mode": "major",
+      "category": "modal_interchange",
+      "function_role": "モーダルインターチェンジ (同主短調借用)",
+      "short_tagline": "幻想的な別世界へワープする魔法の響き",
+      "emotional_tags": [
+        "幻想的",
+        "浮遊感",
+        "映画的",
+        "甘美"
+      ],
+      "meaning_detail": "bVIに長7度（キーの5th音！）が乗ることで、トニックとの共通音を保ったまま別世界へ連れて行くような幻想的でリッチな色彩が生まれる。",
+      "voice_leading_tip": "I△7 から直接 bVI△7 へ飛ぶ三度近親転調的な動きは、一瞬で空気を変える。",
+      "example_tracks": [
+        "Jevetta Steele『Calling You』",
+        "長瀬有花『スケルトン』"
+      ]
+    },
+    {
+      "roman": "bIII",
+      "key_mode": "major",
+      "category": "modal_interchange",
+      "function_role": "モーダルインターチェンジ (同主短調借用)",
+      "short_tagline": "クールで力強い色彩変化！一気に視界が切り替わる",
+      "emotional_tags": [
+        "クール",
+        "力強い",
+        "ドラマチック",
+        "意外性"
+      ],
+      "meaning_detail": "同主短調の平行長調トニックにあたる借用コード。Iから短3度上のメジャーコードへ移ることで、クールな高揚感と異世界的な広がりを生む。",
+      "voice_leading_tip": "I → bIII → IV のブルージーかつ壮大な上昇ラインはロックやゲーム音楽で映える。",
+      "example_tracks": [
+        "FFシリーズ",
+        "ロック・フュージョン名曲"
+      ]
+    },
+    {
+      "roman": "bIII△7",
+      "key_mode": "major",
+      "category": "modal_interchange",
+      "function_role": "モーダルインターチェンジ (同主短調借用)",
+      "short_tagline": "透明感と異国情緒が漂う洗練されたサプライズ",
+      "emotional_tags": [
+        "洗練",
+        "浮遊感",
+        "透明感",
+        "ネオシティポップ"
+      ],
+      "meaning_detail": "bIIIにM7(キーの2nd)を加えることで、クールな色彩変化に都会的な透明感が加わる。",
+      "voice_leading_tip": "bVI△7 → bIII△7 → bVII△7 と5度圏を巡ると極上の浮遊ループになる。",
+      "example_tracks": [
+        "ネオソウル・シティポップ楽曲"
+      ]
+    },
+    {
+      "roman": "bII△7",
+      "key_mode": "major",
+      "category": "modal_interchange",
+      "function_role": "ナポリ / フリジアン借用",
+      "short_tagline": "エキゾチックで甘美！半音上に浮かぶ蜃気楼",
+      "emotional_tags": [
+        "エキゾチック",
+        "甘美",
+        "幻想的",
+        "余韻"
+      ],
+      "meaning_detail": "フリジアンモードから借りる半音上のメジャーセブンス。I△7と隣り合うことで、ため息が出るほど美しく官能的な浮遊感と余韻を生む。",
+      "voice_leading_tip": "曲の最後で I△7 → bII△7 → I△7 と揺れると、忘れられないエンディングになる。",
+      "example_tracks": [
+        "キリンジ『癇癪と色気』",
+        "ブラジル音楽・ボサノヴァ"
+      ]
+    },
+    {
+      "roman": "bII7",
+      "key_mode": "major",
+      "category": "secondary_dominant",
+      "function_role": "裏コード / トライトーン代理 (subV7)",
+      "short_tagline": "半音下降でヌルッと解決！大人のジャジー色気",
+      "emotional_tags": [
+        "色気",
+        "ジャジー",
+        "都会的",
+        "滑らか"
+      ],
+      "meaning_detail": "V7と全く同じトライトーンを共有する裏コード。IIm7 → bII7 → I△7 の半音下降ベースラインは、都会的で洗練された色気の極致。",
+      "voice_leading_tip": "bII7(#11)にするとV7オルタードの響きをそのまま滑らかなベースで鳴らせる。",
+      "example_tracks": [
+        "椎名林檎『正しい街』",
+        "ジャズ・渋谷系全般"
+      ]
+    },
+    {
+      "roman": "IIm7(b5)",
+      "key_mode": "major",
+      "category": "modal_interchange",
+      "function_role": "サブドミナントマイナー (SDM / 同主短調借用)",
+      "short_tagline": "切なさに陰影を足す、大人びた哀愁の入口",
+      "emotional_tags": [
+        "切ない",
+        "大人っぽい",
+        "陰影",
+        "洗練"
+      ],
+      "meaning_detail": "同主短調のIIm7(b5)をメジャーキーに持ち込む技。IVm6と構成音が同じで、IIm7(b5) → V7(b9) → I の切ない解決はバラードの至宝。",
+      "voice_leading_tip": "b6度の音が内声でV7のb9→Iの5thへ半音下降するラインが泣ける。",
+      "example_tracks": [
+        "MISIA『Everything』",
+        "ボサノヴァ・バラード名曲"
+      ]
+    },
+    {
+      "roman": "#IVm7(b5)",
+      "key_mode": "major",
+      "category": "chromatic_magic",
+      "function_role": "クロマチック・サブドミナント / パッシング",
+      "short_tagline": "#IVm7(b5)の切なさ！胸を締めつける和声の極み",
+      "emotional_tags": [
+        "切なさ",
+        "叙情",
+        "都会的",
+        "涙腺"
+      ],
+      "meaning_detail": "和声マジック研究所でも繰り返し称賛される切なさの必殺コード。IVのベースを半音上げるだけで、甘酸っぱい緊張と胸がキュッとなる切なさが爆発する。",
+      "voice_leading_tip": "IV△7 → #IVm7(b5) → IV/V (または V/IV) や、#IVm7(b5) → IVm6 → IIIm7 の流れは反則級の美しさ。",
+      "example_tracks": [
+        "くるり『言葉はさんかく こころは四角』",
+        "鹿乃『CAFUNE』",
+        "田中秀和サウンド"
+      ]
+    },
+    {
+      "roman": "#Idim7",
+      "key_mode": "major",
+      "category": "chromatic_magic",
+      "function_role": "パッシングディミニッシュ (上昇)",
+      "short_tagline": "半音で繋ぐ職人技！おしゃれな高揚スパイス",
+      "emotional_tags": [
+        "おしゃれ",
+        "都会的",
+        "滑らか",
+        "期待感"
+      ],
+      "meaning_detail": "I と IIm7 の間を半音で滑らかに繋ぐパッシングディミニッシュ。実質VI7(b9)のルート抜きであり、ジャジーな色気と心地よい推進力を与える。",
+      "voice_leading_tip": "I → #Idim7 → IIm7 の半音上昇ベースが極上のグルーヴを作る。",
+      "example_tracks": [
+        "Steely Dan",
+        "渋谷系・シティポップ全般"
+      ]
+    },
+    {
+      "roman": "#IIdim7",
+      "key_mode": "major",
+      "category": "chromatic_magic",
+      "function_role": "パッシングディミニッシュ (上昇)",
+      "short_tagline": "切なさを加速させる半音ステップ",
+      "emotional_tags": [
+        "切ない",
+        "洗練",
+        "滑らか",
+        "ドラマチック"
+      ],
+      "meaning_detail": "IIm7 から IIIm7 へ半音で駆け上がるパッシングディミニッシュ。繊細で都会的なニュアンスを添える。",
+      "voice_leading_tip": "IIm7 → #IIdim7 → IIIm7 とベースが半音階段を登る心地よさを味わう。",
+      "example_tracks": [
+        "シティポップ・AOR全般"
+      ]
+    },
+    {
+      "roman": "#IVdim7",
+      "key_mode": "major",
+      "category": "chromatic_magic",
+      "function_role": "パッシングディミニッシュ (IV→V架け橋)",
+      "short_tagline": "サビ前でグッと胸が高鳴る！ドラマチックな半音上昇",
+      "emotional_tags": [
+        "高揚感",
+        "切なさ",
+        "ドラマチック",
+        "推進力"
+      ],
+      "meaning_detail": "IV と V（またはI/V）の間を半音で繋ぐ王道のパッシングディミニッシュ。実質II7(b9)の響きを持ち、サビ直前の感情を一気に最高潮へ押し上げる。",
+      "voice_leading_tip": "IV → #IVdim7 → I/V → V7 の流れはミュージカルや名バラードの黄金律。",
+      "example_tracks": [
+        "ミュージカル『The Light in the Piazza』",
+        "アイドルソング名曲"
+      ]
+    },
+    {
+      "roman": "#Vdim7",
+      "key_mode": "major",
+      "category": "chromatic_magic",
+      "function_role": "パッシングディミニッシュ (V→VI架け橋)",
+      "short_tagline": "VからVIへ切なく引き寄せる半音の魔法",
+      "emotional_tags": [
+        "切ない",
+        "緊張感",
+        "ドラマ",
+        "推進力"
+      ],
+      "meaning_detail": "V と VIm の間を半音で繋ぐディミニッシュ（実質III7(b9)のルート抜き）。切ない展開へ一気にギアを切り替える。",
+      "voice_leading_tip": "V → #Vdim7 → VIm のベース上昇は、聴く人の感情を自然とサビの切なさへ運ぶ。",
+      "example_tracks": [
+        "J-POP・アニソン・ゲーム音楽全般"
+      ]
+    },
+    {
+      "roman": "Vaug",
+      "key_mode": "major",
+      "category": "chromatic_magic",
+      "function_role": "オーギュメント・ドミナント",
+      "short_tagline": "とんでもないaug！甘く妖艶な浮遊と期待",
+      "emotional_tags": [
+        "妖艶",
+        "幻想的",
+        "浮遊感",
+        "おしゃれ"
+      ],
+      "meaning_detail": "Vの5thを半音上げたオーギュメント。#5音がトニックの3rdへ半音上行したがるため、不思議で甘美な浮遊感と強い高揚を生む。",
+      "voice_leading_tip": "V → Vaug → I の内声上昇（2 → #2 → 3）が都会的な色気を放つ。",
+      "example_tracks": [
+        "氷渡香名江『メタモルフォーゼ』",
+        "学マス・シティポップ"
+      ]
+    },
+    {
+      "roman": "Iaug",
+      "key_mode": "major",
+      "category": "chromatic_magic",
+      "function_role": "トニック・クリシェ / 浮遊変化",
+      "short_tagline": "日常がふわりと歪む、夢見心地のスパイス",
+      "emotional_tags": [
+        "幻想的",
+        "夢見心地",
+        "不思議",
+        "期待"
+      ],
+      "meaning_detail": "安定したIの5thを半音上げることで、日常の景色が急にファンタジックに歪むような浮遊感を作る。IVやVImへの橋渡しにも絶品。",
+      "voice_leading_tip": "I → Iaug → I6 → I7 と5thが半音ずつ上がるクリシェは王道の美しさ。",
+      "example_tracks": [
+        "ビートルズ・ディズニー・渋谷系"
+      ]
+    },
+    {
+      "roman": "Im",
+      "key_mode": "minor",
+      "category": "diatonic",
+      "function_role": "マイナートニック (Tm)",
+      "short_tagline": "静謐な哀愁と物語の深み",
+      "emotional_tags": [
+        "哀愁",
+        "静謐",
+        "荘厳",
+        "内省"
+      ],
+      "meaning_detail": "短調の重力中心。深い哀しみだけでなく、広大な海や夜空のような静謐さ・荘厳さ・冒険の始まりを象徴するホーム。",
+      "voice_leading_tip": "Im → Im△7 → Im7 → Im6 のクリシェや、add9を加えると透明な哀愁が際立つ。",
+      "example_tracks": [
+        "FINAL FANTASY III『果てしなき大海原』",
+        "光田康典『風の憧憬』"
+      ]
+    },
+    {
+      "roman": "Im7",
+      "key_mode": "minor",
+      "category": "diatonic",
+      "function_role": "マイナートニック (Tm)",
+      "short_tagline": "クールでメロウ、余韻を残す静かなホーム",
+      "emotional_tags": [
+        "メロウ",
+        "クール",
+        "切ない",
+        "透明感"
+      ],
+      "meaning_detail": "Imに短7度を加えることで、重苦しさが消えて都会的でクールな哀愁に変わる。",
+      "voice_leading_tip": "9thや11thを添えるとネオソウルや現代ゲーム音楽の透明感が出る。",
+      "example_tracks": [
+        "NewJeans『Attention』",
+        "J-Fusion楽曲"
+      ]
+    },
+    {
+      "roman": "IIm7(b5)",
+      "key_mode": "minor",
+      "category": "diatonic",
+      "function_role": "マイナーサブドミナント (SDm)",
+      "short_tagline": "胸を締めつける、マイナー2-5の切ない助走",
+      "emotional_tags": [
+        "切ない",
+        "緊張感",
+        "哀愁",
+        "ドラマ"
+      ],
+      "meaning_detail": "短調のダイアトニックII度。減5度の切迫した響きが、続くV7への劇的なドラマを用意する。",
+      "voice_leading_tip": "IIm7(b5) → V7 → Im は短調における最も美しい終止の型。",
+      "example_tracks": [
+        "椎名林檎『正しい街』",
+        "ジャズ・クラシック全般"
+      ]
+    },
+    {
+      "roman": "bIII",
+      "key_mode": "minor",
+      "category": "diatonic",
+      "function_role": "平行長調トニック (Tm代理)",
+      "short_tagline": "雲の切れ間から差す光！希望の広がり",
+      "emotional_tags": [
+        "希望",
+        "光",
+        "開放感",
+        "壮大"
+      ],
+      "meaning_detail": "短調における平行長調のトニック。哀愁のマイナー空間からふっと視界が開け、温かい光や希望が差し込む瞬間を演出する。",
+      "voice_leading_tip": "Im → bVII → bVI → bIII や Im → bIII の流れはRPGフィールド曲の王道。",
+      "example_tracks": [
+        "FINAL FANTASY III『果てしなき大海原』",
+        "ゲーム音楽全般"
+      ]
+    },
+    {
+      "roman": "bIII△7",
+      "key_mode": "minor",
+      "category": "diatonic",
+      "function_role": "平行長調トニック (Tm代理)",
+      "short_tagline": "澄み渡る光と、ほんのり切ない希望",
+      "emotional_tags": [
+        "透明感",
+        "希望",
+        "ノスタルジー",
+        "美しい"
+      ],
+      "meaning_detail": "bIIIに長7度を加えることで、明るすぎず切なさの余韻を抱えた美しい光の響きになる。",
+      "voice_leading_tip": "Im7 → bIII△7 の移行は共通音が多く、驚くほど滑らかに景色が開ける。",
+      "example_tracks": [
+        "シティポップ・アニメ劇伴"
+      ]
+    },
+    {
+      "roman": "IVm",
+      "key_mode": "minor",
+      "category": "diatonic",
+      "function_role": "マイナーサブドミナント (SDm)",
+      "short_tagline": "深い郷愁と、静かに波打つ感情",
+      "emotional_tags": [
+        "深い哀愁",
+        "郷愁",
+        "切ない",
+        "静けさ"
+      ],
+      "meaning_detail": "短調のサブドミナント。ImからIVmへ移ると、感情が内側へと深く沈み込み、切なくも美しい郷愁が広がる。",
+      "voice_leading_tip": "IVm → V7 → Im の王道終止は普遍的な感動を生む。",
+      "example_tracks": [
+        "FINAL FANTASY III『果てしなき大海原』",
+        "クラシック短調名曲"
+      ]
+    },
+    {
+      "roman": "IV",
+      "key_mode": "minor",
+      "category": "modal_interchange",
+      "function_role": "ドリアン借用 (Dorian IV)",
+      "short_tagline": "ドリアンの魔法！切なさの中に灯る気高い光",
+      "emotional_tags": [
+        "ドリアン",
+        "神秘的",
+        "気高さ",
+        "ノスタルジー"
+      ],
+      "meaning_detail": "本来マイナーのIVmをメジャー化する「ドリアン・モード」の響き。暗いだけでなく、中世ファンタジーやケルト音楽のような神秘性と気高い希望をもたらす。",
+      "voice_leading_tip": "Im → IV の往復は、光田康典や植松伸夫のRPG名曲でも頻出する極上の響き。",
+      "example_tracks": [
+        "光田康典『風の憧憬』",
+        "FINAL FANTASY シリーズ"
+      ]
+    },
+    {
+      "roman": "Vm",
+      "key_mode": "minor",
+      "category": "diatonic",
+      "function_role": "ナチュラルマイナー・ドミナント (Dm)",
+      "short_tagline": "導音を持たない、古風で穏やかな哀愁",
+      "emotional_tags": [
+        "古風",
+        "穏やか",
+        "ノスタルジー",
+        "ファンタジー"
+      ],
+      "meaning_detail": "V7のような強い解決欲求をあえて抑えた自然短音階のドミナント。中世的・ケルト的・RPG的な優しい哀愁と広がりを作る。",
+      "voice_leading_tip": "Im → Vm → bVI → bVII のような進行で、優しく雄大な時間の流れを演出できる。",
+      "example_tracks": [
+        "FINAL FANTASY III『果てしなき大海原』",
+        "ケルト・ゲーム音楽"
+      ]
+    },
+    {
+      "roman": "V7",
+      "key_mode": "minor",
+      "category": "secondary_dominant",
+      "function_role": "ハーモニックマイナー・ドミナント (D)",
+      "short_tagline": "導音が切り裂く！劇的で情熱的な緊張",
+      "emotional_tags": [
+        "情熱",
+        "劇的",
+        "切迫感",
+        "クラシック"
+      ],
+      "meaning_detail": "和声的短音階から導音(#7th)を導入したドミナント。Vmの穏やかさから一変し、Imへ強く引き戻す劇的なドラマと情熱を生む。",
+      "voice_leading_tip": "bVI → V7 → Im の流れは哀愁と情熱が交錯する鉄板カデンツ。",
+      "example_tracks": [
+        "椎名林檎『正しい街』",
+        "クラシック・タンゴ・ゲーム音楽"
+      ]
+    },
+    {
+      "roman": "bVI",
+      "key_mode": "minor",
+      "category": "diatonic",
+      "function_role": "マイナーサブドミナント代理 (SDm)",
+      "short_tagline": "胸が震える！雄大でロマンチックな高まり",
+      "emotional_tags": [
+        "雄大",
+        "ロマンチック",
+        "切ない",
+        "感動"
+      ],
+      "meaning_detail": "短調で最も感動的な彩りを持つメジャーコード。Imの静けさからbVIへ移る瞬間、物語が壮大なスケールへ解き放たれる。",
+      "voice_leading_tip": "bVI → bVII → Im は哀愁と力強さを兼ね備えた不朽の進行。",
+      "example_tracks": [
+        "FINAL FANTASY III『果てしなき大海原』",
+        "アニソン・RPG名曲"
+      ]
+    },
+    {
+      "roman": "bVI△7",
+      "key_mode": "minor",
+      "category": "diatonic",
+      "function_role": "マイナーサブドミナント代理 (SDm)",
+      "short_tagline": "切なくも美しい、星降る夜のような透明感",
+      "emotional_tags": [
+        "透明感",
+        "切ない",
+        "ロマンチック",
+        "余韻"
+      ],
+      "meaning_detail": "bVIに長7度(キーの5th)が響くことで、雄大さの中にガラス細工のような繊細さと透明感が宿る。",
+      "voice_leading_tip": "Imと2音を共有するため、穏やかに場面を広げたいときに最適。",
+      "example_tracks": [
+        "現代ゲーム音楽・ネオクラシック"
+      ]
+    },
+    {
+      "roman": "bVII",
+      "key_mode": "minor",
+      "category": "diatonic",
+      "function_role": "サブトニック (Dm代理)",
+      "short_tagline": "風を切るような推進力と冒険の予感",
+      "emotional_tags": [
+        "冒険",
+        "風",
+        "推進力",
+        "切ない希望"
+      ],
+      "meaning_detail": "短調の全音下に位置するメジャーコード。ImからbVIIへ降りると、海や大空へ漕ぎ出すような開放感と切ない冒険心が湧き上がる。",
+      "voice_leading_tip": "Im → bVII → bVI → bVII → Im の往復は、果てしない旅路を描く黄金進行。",
+      "example_tracks": [
+        "FINAL FANTASY III『果てしなき大海原』",
+        "光田康典『風の憧憬』"
+      ]
+    },
+    {
+      "roman": "I",
+      "key_mode": "minor",
+      "category": "modal_interchange",
+      "function_role": "ピカルディ終止 (同主長調借用)",
+      "short_tagline": "ピカルディ終止！長い夜の果てに差す一条の光",
+      "emotional_tags": [
+        "救済",
+        "光",
+        "浄化",
+        "感動"
+      ],
+      "meaning_detail": "短調の楽曲の最後や節目をあえてメジャーのIで終える古典的かつ最強の和声マジック。哀しみを包み込む温かい光と救済感をもたらす。",
+      "voice_leading_tip": "IVm や bVII から I メジャーへ着地すると、涙が出るほど美しいカタルシスが生まれる。",
+      "example_tracks": [
+        "バッハ・植松伸夫・クラシック名曲"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "oudou",
+      "name": "王道進行",
+      "sequence": [
+        "IV",
+        "V",
+        "IIIm",
+        "VIm"
+      ],
+      "key_mode": "major",
+      "category": "diatonic",
+      "tagline": "J-POP不滅の黄金律！高揚と切なさの完璧な曲線",
+      "detail": "IVで視界が開き、Vで高揚し、IIImで切なく受け止めてVImの哀愁へ着地する。日本人の琴線に最も深く刺さる感情曲線。"
+    },
+    {
+      "id": "marusa",
+      "name": "丸サ進行 (Just The Two of Us)",
+      "sequence": [
+        "IV",
+        "III7",
+        "VIm",
+        "I7"
+      ],
+      "key_mode": "major",
+      "category": "secondary_dominant",
+      "tagline": "都会的で中毒性抜群！切なさと色気のループ",
+      "detail": "IV△7の甘酸っぱさからIII7の強烈な切なさへ突き刺さり、VIm7へ解決した直後にI7で次へ駆け出す、現代ポップスの最重要進行。"
+    },
+    {
+      "id": "komuro",
+      "name": "小室進行",
+      "sequence": [
+        "VIm",
+        "IV",
+        "V",
+        "I"
+      ],
+      "key_mode": "major",
+      "category": "diatonic",
+      "tagline": "哀愁から一気に駆け上がるドラマチックな高揚感",
+      "detail": "VImの陰りから始まり、IV→V→Iと光へ向かって駆け上がることで、切なさと疾走感を両立させる。"
+    },
+    {
+      "id": "canon_descent",
+      "name": "カノン進行 / ベース下降ライン",
+      "sequence": [
+        "I",
+        "V",
+        "VIm",
+        "IIIm",
+        "IV"
+      ],
+      "key_mode": "major",
+      "category": "slash_voicing",
+      "tagline": "心を優しく包み込む、普遍の美しさ",
+      "detail": "ベースラインが滑らかに階段を降りていく（I→V/VII→VIm→IIIm/V→IV）ことで、懐かしさと温かさが自然と湧き上がる。"
+    },
+    {
+      "id": "sdm_cadence",
+      "name": "サブドミナントマイナー終止 (IV→IVm→I)",
+      "sequence": [
+        "IV",
+        "IVm",
+        "I"
+      ],
+      "key_mode": "major",
+      "category": "modal_interchange",
+      "tagline": "和声マジックの王道！一瞬で胸が締めつけられる郷愁",
+      "detail": "IVから同主短調のIVmへ切り替わる際、内声が「6→b6→5」と半音下降し、言葉にできないノスタルジーと優しさが溢れ出す。"
+    },
+    {
+      "id": "mario_cadence",
+      "name": "マリオ進行 / 英雄終止 (bVI→bVII→I)",
+      "sequence": [
+        "bVI",
+        "bVII",
+        "I"
+      ],
+      "key_mode": "major",
+      "category": "modal_interchange",
+      "tagline": "全音ステップで駆け上がる！壮大な解放とカタルシス",
+      "detail": "同主短調から借りたbVI・bVIIを全音ずつ駆け上がってIへ到達する、ゲーム音楽やロックで愛される英雄的・感動的な終止。"
+    },
+    {
+      "id": "two_five_one",
+      "name": "ツーファイブワン (II→V→I)",
+      "sequence": [
+        "IIm",
+        "V",
+        "I"
+      ],
+      "key_mode": "major",
+      "category": "diatonic",
+      "tagline": "完全4度上行が生む、最も自然で洗練された解決",
+      "detail": "ジャズからポップスまで貫く和声の背骨。滑らかなガイドトーンの下降が心地よい推進力と安心感を生む。"
+    },
+    {
+      "id": "backdoor",
+      "name": "バックドア進行 (IVm→bVII→I)",
+      "sequence": [
+        "IVm",
+        "bVII",
+        "I"
+      ],
+      "key_mode": "major",
+      "category": "modal_interchange",
+      "tagline": "裏口からふわっと着地！都会的でおしゃれな余韻",
+      "detail": "V7を使わずにIVm7→bVII7からトニックへ滑り込むことで、甘く洗練された浮遊感を保ったまま解決する。"
+    },
+    {
+      "id": "deceptive_vi",
+      "name": "偽終止 (V→VIm)",
+      "sequence": [
+        "V",
+        "VIm"
+      ],
+      "key_mode": "major",
+      "category": "diatonic",
+      "tagline": "着地を切なく裏切る！物語を続けるドラマの演出",
+      "detail": "Iへ解決すると思わせてVImへ着地することで、ハッピーエンドを少し先延ばしにし、切ない余韻と続きへの期待を生む。"
+    },
+    {
+      "id": "floating_bvii",
+      "name": "bVII着地 / 浮遊ターンアラウンド",
+      "sequence": [
+        "IV",
+        "V",
+        "bVII"
+      ],
+      "key_mode": "major",
+      "category": "modal_interchange",
+      "tagline": "意外な着地！重力がふわりと消える浮遊感",
+      "detail": "VからトニックではなくbVII(△7)へ着地する和声マジック。予想外の心地よい浮遊感がクセになる。"
+    },
+    {
+      "id": "sharp_iv_magic",
+      "name": "#IVm7(b5) 切なさの魔法",
+      "sequence": [
+        "IV",
+        "#IVm7(b5)"
+      ],
+      "key_mode": "major",
+      "category": "chromatic_magic",
+      "tagline": "ベースが半音上がった瞬間、切なさが爆発する！",
+      "detail": "IVから#IVm7(b5)へ進むことで、甘酸っぱい緊張感と胸を締めつける叙情性が生まれる、和声マジック研究所お気に入りの必殺技。"
+    },
+    {
+      "id": "andalusian",
+      "name": "アンダルシア進行 (Im→bVII→bVI→V)",
+      "sequence": [
+        "Im",
+        "bVII",
+        "bVI",
+        "V"
+      ],
+      "key_mode": "minor",
+      "category": "diatonic",
+      "tagline": "哀愁と情熱が階段を降りる、不朽のマイナー進行",
+      "detail": "ベースがI→bVII→bVI→Vと順次下降し、Vの強い引力で再びImへ引き戻される劇的なドラマ進行。"
+    },
+    {
+      "id": "aeolian_voyage",
+      "name": "大海原 / 旅路のエオリアン進行 (Im→bVII→bVI→bVII)",
+      "sequence": [
+        "Im",
+        "bVII",
+        "bVI",
+        "bVII"
+      ],
+      "key_mode": "minor",
+      "category": "diatonic",
+      "tagline": "果てしない水平線！哀愁と冒険心が交差する旅路",
+      "detail": "導音を使わず自然短音階のメジャーコード(bVII, bVI)を揺蕩うことで、雄大で切なく、どこまでも続く旅路のような情景を描く。"
+    },
+    {
+      "id": "minor_to_relative",
+      "name": "短調から平行長調への光 (Im→bVII→bIII)",
+      "sequence": [
+        "Im",
+        "bVII",
+        "bIII"
+      ],
+      "key_mode": "minor",
+      "category": "diatonic",
+      "tagline": "哀愁の雲が割れ、希望の光が差し込む瞬間",
+      "detail": "ImからbVIIを橋渡しにして平行長調のトニックbIIIへ開くことで、切なさの中に温かい希望と広がりが生まれる。"
+    },
+    {
+      "id": "minor_plagal_hope",
+      "name": "マイナー哀愁とドリアン光 (Im→IV)",
+      "sequence": [
+        "Im",
+        "IV"
+      ],
+      "key_mode": "minor",
+      "category": "modal_interchange",
+      "tagline": "ドリアン・モードの神秘！気高く澄んだ切なさ",
+      "detail": "短調の中でIVをメジャーに保つことで、暗くなりすぎず幻想的で気高いファンタジー空間を生み出す。"
+    },
+    {
+      "id": "tritone_sub",
+      "name": "裏コード進行 (IIm→bII7→I)",
+      "sequence": [
+        "IIm",
+        "bII7",
+        "I"
+      ],
+      "key_mode": "major",
+      "category": "secondary_dominant",
+      "tagline": "半音下降ベースで溶け込む、都会的なジャズ終止",
+      "detail": "V7を裏コードbII7に置き換えることで、II→bII→Iの艶やかな半音ベースラインが生まれる。"
+    }
+  ]
+}

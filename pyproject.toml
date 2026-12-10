@@ -1,0 +1,19 @@
+[project]
+name = "harmonic-magic-lab"
+version = "0.1.0"
+description = "和声マジック研究所 / Harmonic Magic Lab — Chord Meaning DB & Audio Progression Analyzer"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "python-multipart>=0.0.12",
+    "numpy>=2.0.0",
+    "scipy>=1.14.0",
+    "librosa>=0.10.2",
+    "soundfile>=0.12.1",
+    "yt-dlp[default]>=2026.12.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
